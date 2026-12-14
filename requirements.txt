@@ -1,0 +1,6 @@
+QwaveMPS==1.0.2
+numpy>=2.0
+scipy
+ncon
+tqdm
+matplotlib
