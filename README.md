@@ -2,7 +2,7 @@
 
 Code and data for the paper
 
-> M. Bundgaard-Nielsen, J. Iles-Smith, S. Hughes, *Exact quantum-pulse scattering and time-delayed feedback for quantum emitters with non-Markovian phonon baths* (2026)
+> M. Bundgaard-Nielsen, J. Iles-Smith, S. Hughes, *Exact quantum-pulse scattering and time-delayed feedback for quantum emitters with non-Markovian phonon baths*, [arXiv:2612.22697](https://arxiv.org/abs/2612.22697) (2026)
 
 A two-level emitter couples to a waveguide and to a bath of acoustic phonons. Both are treated
 numerically exactly with tensor networks:
